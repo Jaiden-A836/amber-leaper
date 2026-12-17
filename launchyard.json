@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Amber Leaper",
+    "slug": "amber-leaper",
+    "genre": "platformer",
+    "seed": 671847352,
+    "os_target": "linux",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_blocks",
+        "name": "Falling Blocks",
+        "desc": "Blocks that drop from the ceiling"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "floaty_jump",
+        "name": "Floaty Jump",
+        "desc": "Slow, long jumps with lots of air time"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "coin_rush",
+        "name": "Coin Rush",
+        "desc": "Take every coin to reveal the exit",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Take every coin to make the exit flag appear, then run for it."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "blueprint",
+        "name": "Blueprint",
+        "desc": "Thin technical line drawing",
+        "extra": {
+          "font": "\"Avenir Next\", Futura, \"Segoe UI\", sans-serif",
+          "frame": "dashed",
+          "radius": "4px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "solar_pop",
+        "name": "Solar Pop",
+        "desc": "Sunny yellow on dark olive, bright triangle-wave sound",
+        "extra": {
+          "accent": "#FACC15",
+          "bg": "#1C1905",
+          "danger": "#F97316",
+          "root": "164.81",
+          "scale": "0, 2, 4, 5, 7, 9, 11",
+          "tempo": "144",
+          "text": "#FFF7D1",
+          "wave": "Triangle"
+        }
+      }
+    },
+    "params": {
+      "hazards": 1,
+      "height": 12,
+      "hue_shift": 5,
+      "targets": 8,
+      "tick_ms": 80,
+      "tone_shift": 2,
+      "turn_limit": 979,
+      "width": 31
+    },
+    "description": "Amber Leaper is a platformer with Floaty Jump movement, Falling Blocks as hazards and Coin Rush rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "e823125ff002e8cbc958a5ab964e9fd43e71ffd8b5322f3ce482a095d61a5d0f",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
